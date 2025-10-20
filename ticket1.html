@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>innerText</title>
+    <script>
+        function DeleteClick(){
+            k=confirm("DeleteRecord \n Record will be Deleted\n Are you sure")
+            if(k==true){
+                console.error("ok clicked")
+                document.querySelector("h1").outerHTML="Record deleted Successfully";
+
+            }
+            else{
+                alert("you cancelled")
+                console.log("you cancelled"); 
+            }
+        }
+    </script>
+</head>
+<body>
+    <button onclick="DeleteClick()">Click Me</button>
+    <h1></h1>
+</body>
+</html>

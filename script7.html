@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Form Validation</title>
+    <script>
+        function submitForm() {
+           
+            const username = document.getElementById("username").value.trim();
+            const password = document.getElementById("password").value.trim();
+
+            // Simple validations
+            if (username === "") {
+                alert("Please enter your username!");
+                return;
+            }
+
+            if (password === "") {
+                alert("Please enter your password!");
+                return;
+            }
+
+            if (password.length < 6) {
+                alert("Password must be at least 6 characters long!");
+                return;
+            }
+
+            // If all checks pass
+            alert("Form submitted successfully!\nUsername: " + username + "\nPassword: " + password);
+        }
+    </script>
+</head>
+<body>
+    <h1>Login Form</h1>
+
+    <form id="loginForm">
+        <label>Username:</label><br>
+        <input type="text" id="username" placeholder="Enter your name"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" id="password" placeholder="Enter your password"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
